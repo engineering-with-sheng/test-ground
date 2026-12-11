@@ -26,6 +26,10 @@
     nav { display: flex; gap: .5rem; margin-top: 1.5rem; }
     nav a { padding: .55rem 1rem; border: 1px solid #bbaabf; border-radius: .65rem; }
     nav a[aria-current] { color: #fff7f2; background: #241938; border-color: #241938; }
+    .patreon-card { max-width: 36rem; margin-top: 1rem; }
+    .patreon-card img { aspect-ratio: 1.91; }
+    details { margin-top: 1rem; }
+    summary { cursor: pointer; font-weight: 650; }
   </style>
 </head>
 <body>
@@ -76,15 +80,26 @@
     <div id="patreon">
       <section aria-labelledby="patreon-product-heading">
         <h2 id="patreon-product-heading">The Potential Dropout on Patreon</h2>
-        <p>Patreon only allows its shop and product pages to be framed on its own site. Use the links to open them directly.</p>
-        <h3>Calculus 3 — Complete Notes in 34 Parts</h3>
-        <a href="https://www.patreon.com/ThePotentialDropout/shop/calculus-3-complete-notes-in-34-parts-304531" target="_blank" rel="noopener">View product on Patreon ↗</a>
-        <iframe title="Patreon Calculus 3 product embed test" src="https://www.patreon.com/ThePotentialDropout/shop/calculus-3-complete-notes-in-34-parts-304531" loading="lazy"></iframe>
+        <article class="patreon-card">
+          <img src="https://www.patreon.com/ig/card-teaser-image/product/304531.png?v=l2yhov" alt="" loading="lazy">
+          <h3>Calculus 3 — Complete Notes in 34 Parts</h3>
+          <p>Downloadable notes covering vectors, partial derivatives, multiple integrals, and vector calculus.</p>
+          <a href="https://www.patreon.com/ThePotentialDropout/shop/calculus-3-complete-notes-in-34-parts-304531" target="_blank" rel="noopener">View product on Patreon ↗</a>
+        </article>
+        <details>
+          <summary>Direct product iframe test</summary>
+          <p>Patreon restricts framing to its own site.</p>
+          <iframe title="Patreon Calculus 3 product embed test" src="https://www.patreon.com/ThePotentialDropout/shop/calculus-3-complete-notes-in-34-parts-304531" loading="lazy"></iframe>
+        </details>
       </section>
       <section aria-labelledby="patreon-shop-heading">
         <h2 id="patreon-shop-heading">Patreon shop</h2>
         <a href="https://www.patreon.com/cw/ThePotentialDropout/shop" target="_blank" rel="noopener">Open the Patreon shop ↗</a>
-        <iframe title="The Potential Dropout Patreon shop embed test" src="https://www.patreon.com/cw/ThePotentialDropout/shop" loading="lazy"></iframe>
+        <details>
+          <summary>Direct shop iframe test</summary>
+          <p>Patreon restricts framing to its own site.</p>
+          <iframe title="The Potential Dropout Patreon shop embed test" src="https://www.patreon.com/cw/ThePotentialDropout/shop" loading="lazy"></iframe>
+        </details>
       </section>
     </div>
   </main>
