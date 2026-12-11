@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>This is a merch product site embed test</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #f8f3ef; color: #262033; font: 1rem/1.55 system-ui, sans-serif; }
+    main { max-width: 68rem; margin: auto; padding: clamp(1.2rem, 5vw, 3.5rem); }
+    header { padding: clamp(1.5rem, 5vw, 3.5rem); background: #241938; color: #fff7f2; border-radius: 1.5rem; }
+    h1, h2 { margin: 0; font-family: Georgia, serif; line-height: 1.08; }
+    h1 { max-width: 16ch; font-size: clamp(2.15rem, 6vw, 4.5rem); }
+    h2 { font-size: clamp(1.65rem, 4vw, 2.4rem); }
+    header p { margin-bottom: 0; color: #edcfe0; }
+    section { margin-top: 2.75rem; }
+    .products { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr)); gap: 1rem; margin: 1rem 0; }
+    article { display: flex; flex-direction: column; align-items: start; background: #fff; border: 1px solid #e2d6e0; border-radius: 1rem; padding: .8rem; }
+    img { width: 100%; height: auto; aspect-ratio: 1; object-fit: contain; background: #f8edf2; border-radius: .65rem; }
+    h3 { margin: .75rem 0 .5rem; line-height: 1.3; }
+    article a { margin-top: auto; }
+    a { color: #65315e; text-underline-offset: .18em; font-weight: 650; }
+    label { display: block; font-weight: 650; }
+    select { max-width: 100%; margin: .35rem 0 0; padding: .55rem; font: inherit; color: inherit; background: white; border: 1px solid #87758c; border-radius: .5rem; }
+    iframe { display: block; width: 100%; height: 32rem; margin-top: 1rem; border: 1px solid #bbaabf; border-radius: .75rem; background: #fff; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>This is a merch product site embed test</h1>
+      <p>Moonstruck Crystals / Kara Pavlik on Dashery</p>
+    </header>
+    <section aria-labelledby="products-heading">
+      <h2 id="products-heading">Individual products</h2>
+      <div class="products">
+        <article>
+          <img width="630" height="630" src="https://images.teepublic.com/derived/production/designs/99720429_0/1790984096/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_21_0_428x,s_630,q_90.jpg" alt="Full of Anxietea Kitty Cat T-Shirt">
+          <h3>Full of Anxietea Kitty Cat T-Shirt</h3>
+          <a href="https://kittensgivestitches.dashery.com/products/99720429-full-of-anxietea-kitty-cat-t-shirt" target="_blank" rel="noopener">View product on Dashery ↗</a>
+        </article>
+        <article>
+          <img width="630" height="630" src="https://images.teepublic.com/derived/production/designs/84962467_0/1765673187/i_m:bi_production_blanks_gbajnunp66ec7xftnpq1_1507037314,c_160_131_x788,bc_fac2cd,s_630,q_90.jpg" alt="Gemini Christmas Ghost Pillow">
+          <h3>Gemini Christmas Ghost Pillow</h3>
+          <a href="https://kittensgivestitches.dashery.com/products/84962467-gemini-christmas-ghost-throw-pillow" target="_blank" rel="noopener">View product on Dashery ↗</a>
+        </article>
+        <article>
+          <img width="630" height="630" src="https://images.teepublic.com/derived/production/designs/89353946_0/1774115011/i_m:bi_production_blanks_w00xdkhjelyrnp8i8wxr_1466696262,c_113_48_x705,bc_fac2cd,s_630,q_90.jpg" alt="Scorpio Spring Kitty Cat Mug">
+          <h3>Scorpio Spring Kitty Cat Mug</h3>
+          <a href="https://kittensgivestitches.dashery.com/products/89353946-scorpio-spring-kitty-cat-mug" target="_blank" rel="noopener">View product on Dashery ↗</a>
+        </article>
+      </div>
+      <p>This window loads the selected product directly from Dashery. If your browser shows an error, use the product link above.</p>
+      <label for="product">Product to test</label>
+      <select id="product">
+        <option value="https://kittensgivestitches.dashery.com/products/99720429-full-of-anxietea-kitty-cat-t-shirt">Full of Anxietea Kitty Cat T-Shirt</option>
+        <option value="https://kittensgivestitches.dashery.com/products/84962467-gemini-christmas-ghost-throw-pillow">Gemini Christmas Ghost Pillow</option>
+        <option value="https://kittensgivestitches.dashery.com/products/89353946-scorpio-spring-kitty-cat-mug">Scorpio Spring Kitty Cat Mug</option>
+      </select>
+      <iframe id="product-frame" title="Dashery product embed test" src="https://kittensgivestitches.dashery.com/products/99720429-full-of-anxietea-kitty-cat-t-shirt"></iframe>
+    </section>
+    <section aria-labelledby="store-heading">
+      <h2 id="store-heading">Full storefront</h2>
+      <p>This window loads the storefront directly from Dashery. <a href="https://kittensgivestitches.dashery.com/" target="_blank" rel="noopener">Open the full store ↗</a></p>
+      <iframe title="Dashery storefront embed test" src="https://kittensgivestitches.dashery.com/"></iframe>
+    </section>
+  </main>
+  <script>
+    const productSelect = document.querySelector('#product');
+    const productFrame = document.querySelector('#product-frame');
+    productSelect.addEventListener('change', () => {
+      productFrame.src = productSelect.value;
+    });
+  </script>
+</body>
+</html>
